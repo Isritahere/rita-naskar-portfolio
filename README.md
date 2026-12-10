@@ -1,2 +1,13 @@
-# rita-naskar-portfolio
-A luxury editorial fashion modelling portfolio for Rita Naskar, featuring cinematic visuals, monochrome photography, fashion galleries and a minimalist design.
+# Rita Naskar
+
+Fashion Model | Jaipur, India
+
+Welcome to my modelling portfolio.
+
+Passionate about fashion, photography, editorial shoots and creative collaborations.
+
+**Contact:** isritahere@gmail.com
+
+**Instagram:** [@isritahere](https://www.instagram.com/isritahere/)
+
+© 2026 Rita Naskar
