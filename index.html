@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Rita Naskar — fashion model based in Jaipur, Rajasthan. Editorial portfolio, motion and booking enquiries.">
+  <title>Rita Naskar — Model & Editorial Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Rita Naskar home">RITA<span> NASKAR</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#portfolio">Portfolio</a><a href="#motion">Motion</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-book" href="mailto:isritahere@gmail.com">BOOKINGS <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Introductory film">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-fallback.jpg">
+        <source src="assets/video/hero-billiards.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-topline"><span>MODEL / JAIPUR, INDIA</span><span>PORTFOLIO — 2026</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow">FASHION · EDITORIAL · LIFESTYLE</p>
+        <h1>Presence<br><em>in every frame.</em></h1>
+        <div class="hero-bottom"><p>Rita Naskar<br><span>Fashion Model</span></p><a href="#portfolio" class="discover">DISCOVER THE WORK <b>↓</b></a></div>
+      </div>
+      <div class="hero-index">01 <span>—</span> 04</div>
+    </section>
+
+    <section class="intro section-pad">
+      <p class="eyebrow">01 / THE PORTFOLIO</p>
+      <div class="intro-grid"><h2>Selected<br><em>frames.</em></h2><p>A considered edit of portraits, movement and moments. A visual introduction to Rita's presence in front of the camera.</p></div>
+    </section>
+
+    <section class="portfolio section-pad" id="portfolio">
+      <div class="section-heading"><div><p class="eyebrow">02 / SELECTED WORK</p><h2>Portfolio <em>edit</em></h2></div><div class="filter-row" aria-label="Filter photographs"><button class="filter active" data-filter="all">ALL</button><button class="filter" data-filter="Editorial">EDITORIAL</button><button class="filter" data-filter="Portrait">PORTRAITS</button></div></div>
+      <div class="gallery" id="gallery" aria-live="polite"></div>
+    </section>
+
+    <section class="motion-section" id="motion">
+      <div class="motion-copy section-pad"><p class="eyebrow">03 / MOTION & BEHIND THE SCENES</p><h2>In <em>motion.</em></h2><p>A glimpse of movement, focus and the moments between still frames.</p></div>
+      <div class="motion-frame">
+        <video controls playsinline preload="metadata" poster="assets/images/hero-fallback.jpg">
+          <source src="assets/video/billiards-bts.mp4" type="video/mp4">
+        </video>
+        <span class="motion-label">BILLIARDS / MOVEMENT STUDY</span>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="about-mark">RN</div>
+      <div class="about-content"><p class="eyebrow">04 / THE MODEL</p><h2>Rita<br><em>Naskar.</em></h2><p class="about-lede">A fashion model drawn to expressive imagery, considered styling and the quiet language of a photograph.</p><div class="facts"><div><span>BASED IN</span><strong>Jaipur, Rajasthan, India</strong></div><div><span>AVAILABLE FOR</span><strong>Modelling · Photoshoots · Campaigns · Collaborations</strong></div><div><span>AGE</span><strong>18</strong></div></div></div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <p class="eyebrow">05 / ENQUIRIES & BOOKINGS</p><h2>Let's create<br><em>something lasting.</em></h2>
+      <div class="contact-bottom"><a class="email-link" href="mailto:isritahere@gmail.com">isritahere@gmail.com <span>↗</span></a><a class="instagram-link" href="https://www.instagram.com/isritahere/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#top">RITA<span> NASKAR</span></a><p>INDEPENDENT MODEL PORTFOLIO · 2026</p><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close image viewer">×</button>
+    <button class="lightbox-prev" aria-label="Previous photograph">←</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="lightbox-next" aria-label="Next photograph">→</button>
+    <span class="lightbox-count"></span>
+  </div>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
